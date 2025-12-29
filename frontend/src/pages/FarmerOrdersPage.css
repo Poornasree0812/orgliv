@@ -1,0 +1,75 @@
+.farmer-orders-page {
+  max-width: 1000px;
+  margin: auto;
+  padding: 40px 20px;
+}
+
+.page-title {
+  color: #2f6f4e;
+  margin-bottom: 30px;
+}
+
+.loading-text,
+.empty-text {
+  text-align: center;
+  margin-top: 60px;
+}
+
+.orders-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.order-card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 14px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+.order-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.order-id {
+  font-size: 0.9rem;
+  color: #555;
+}
+
+.status {
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  text-transform: capitalize;
+}
+
+.status.pending {
+  background: #fff3cd;
+}
+
+.status.accepted {
+  background: #d1ecf1;
+}
+
+.status.delivered {
+  background: #d4edda;
+}
+
+.order-section {
+  margin-top: 15px;
+}
+
+.order-item {
+  display: flex;
+  justify-content: space-between;
+  margin: 6px 0;
+}
+
+.order-footer {
+  margin-top: 10px;
+  font-size: 0.85rem;
+  color: #777;
+}
