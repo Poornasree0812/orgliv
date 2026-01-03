@@ -37,7 +37,7 @@ app.use(express.json());
 
 // -------------------- TEST ROUTE --------------------
 app.get("/", (req, res) => {
-  res.send("OrgLiv API is running...");
+  res.send("OrgLiv backend is live...");
 });
 
 app.get("/health", (req, res) => {
